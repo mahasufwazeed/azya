@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "azya"
+version = "0.1.0"
+description = "Fourteen software development roles for the terminal and coding assistants"
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+[project.scripts]
+azya = "azya:main"
+[tool.setuptools]
+py-modules = ["azya"]
